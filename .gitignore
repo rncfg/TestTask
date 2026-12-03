@@ -1,0 +1,12 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+.auth/
+.env
+.env.*
+.DS_Store
+# tc2pw run logs (model answers, attempts, failure logs) stay local
+bonus/tc2pw/runs/
+# local agent tooling (skill links point to this machine only)
+.claude/

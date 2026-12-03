@@ -1,0 +1,8 @@
+# Only GitHub Actions are tracked: they are pinned to commit SHAs and need security bumps.
+# npm packages are pinned on purpose (@types/node follows the Node major used in CI).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
